@@ -3,7 +3,7 @@ module github.com/jenkins-x/jx-git-operator
 go 1.27.0
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/google/uuid v1.6.0
 	github.com/jenkins-x/jx-helpers/v3 v3.11.0
 	github.com/jenkins-x/jx-kube-client/v3 v3.0.11
